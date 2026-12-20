@@ -3,12 +3,11 @@
 Plateforme SaaS de vente en ligne pour les coopératives d'artisans marocains.
 Projet fil rouge du module M114 · Développement web et génie logiciel (INNIA, Settat).
 
-## Binôme
+## Auteur
 
-| Nom | Compte GitHub | Rôle au TP1 |
+| Nom | Compte GitHub | Statut |
 |---|---|---|
-| Nouha FOUBAR | @foubarnouha | pilote (travail individuel) |
-
+| Nouha FOUBAR | @foubarnouha | Travail individuel |
 ## Installer le projet
 
 ```bash
