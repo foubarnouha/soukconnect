@@ -5,7 +5,7 @@ plutôt qu'une erreur technique générique (ValueError).
 """
 
 
-class ErreurSoukConnect(Exception):# noqa: N818
+class ErreurSoukConnect(Exception):  # noqa: N818
     """Racine de toutes les erreurs métier du projet."""
 
 
